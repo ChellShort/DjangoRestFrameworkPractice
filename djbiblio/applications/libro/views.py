@@ -1,13 +1,15 @@
 from django.shortcuts import render
-
+from rest_framework.views import APIView
 # Create your views here.
-from rest_framework.generics import ListAPIView, RetrieveAPIView
-from applications.libro.models import Autor, Libro
+from rest_framework.generics import ListAPIView, RetrieveAPIView, CreateAPIView
+from applications.libro.models import Autor, Libro, Editorial
 from .serializers import (
     AutorSerializer,
     LibroSerializer, 
-    PaginationSerializer)
+    PaginationSerializer,
+    EditorialSerializer)
 from rest_framework.response import Response
+from applications.libro.models import Editorial
 
 class lista_autores(ListAPIView):
     # queryset = Autor.objects.all() # Esto se transforma en sintaxis SQL
@@ -87,3 +89,53 @@ class DetailAutor(RetrieveAPIView):
         instance = self.get_object()
         serializer = self.get_serializer(instance)
         return Response(serializer.data)
+    
+class GuardarEditorial(APIView):
+    
+    def post(self, request):
+        name = request.data["name"]
+        print('='*5 + "Estamos en el post" + "="*5)
+        print(request)
+        print(self.request.data)
+        print('*'*10)
+        print(request.data['name'])
+        return Response({"status": "ok, en post"})
+    
+    # def get(self, request):
+    #     print("Estamos en el get")
+    #     print(request)
+    #     return Response({"status": "ok, en get"})
+    
+    # def delete(self, request):
+    #     print("Estamos en el delete")
+    #     print(request)
+    #     return Response({"status": "ok, en delete"})
+    
+class SaludoPostman(APIView):
+    def get(self, request):
+        print("estamos en el get")
+        print(request)
+        return Response({'status': 'ok GET'})
+    
+    def post(self, request):
+        print("estamos en el post")
+        print(self.request.data)
+        return Response({'status': 'ok POST'})
+    
+    
+class SaveEditorial(APIView): # forma no recomendable de guardar información
+
+    def post(self, request):
+        print("estamos en el post")
+        print(self.request.data)
+        print(request.data["name"])
+        name = request.data["name"]
+        Editorial.objects.create(
+            nombre= name
+        )
+        return Response({'status': 'ok POST'})
+    
+class RegistrarEditorial(CreateAPIView):
+    serializer_class = EditorialSerializer
+    queryset = Editorial.objects.all()
+    

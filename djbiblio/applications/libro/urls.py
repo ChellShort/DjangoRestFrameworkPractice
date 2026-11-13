@@ -16,7 +16,11 @@ urlpatterns = [
     path('api/libros/titulo/', views.LibrosPorTitulo.as_view()),
     path('api/libros_fecha/titulo/', views.FiltrarLibros.as_view()), # http://127.0.0.1:8000/api/libros_fecha/titulo/?titulo=Halo&ano=2025
     path('api/libros_filtrar/autor/', views.LibrosAutor.as_view()),
-    path('api/autor/detail/<pk>/', views.DetailAutor.as_view())
+    path('api/autor/detail/<pk>/', views.DetailAutor.as_view()),
+    path('api/editorial/guardar/', views.GuardarEditorial.as_view()),
+    path('api/postman/post/', views.SaludoPostman.as_view()),
+    path('api/editorial/save/', views.SaveEditorial.as_view()), # esta no es la amnera correcta de guardar nuevas editoriales
+    path('api/editorial/register/', views.RegistrarEditorial.as_view()),
 ]
 
 
