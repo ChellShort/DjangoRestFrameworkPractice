@@ -1,0 +1,9 @@
+services:
+  web:
+    image: nginx_test:latest
+    ports:
+      - 9000:9000
+      - 8000:8000
+    volumes:
+      - ./djbiblio/static_content:/etc/nginx/app/static_content
+    restart: unless-stopped 
