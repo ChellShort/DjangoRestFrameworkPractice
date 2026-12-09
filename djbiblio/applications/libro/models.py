@@ -1,5 +1,7 @@
 from django.db import models
 from .managers import AutorManager, LibroManager
+from .upload_to import upload_to
+
 
 # Las entidades de la DB
 class Autor(models.Model):
@@ -32,7 +34,7 @@ class Libro(models.Model):
     autor = models.ForeignKey(Autor, on_delete=models.CASCADE, verbose_name="Autor")
     editorial = models.ForeignKey(Editorial, on_delete=models.CASCADE, verbose_name = "Editorial")
     lanzamiento = models.DateField('lanzamiento')
-    portada = models.ImageField('portada', upload_to='libro', blank=True, null=True)
+    portada = models.ImageField('portada', upload_to=upload_to, blank=True, null=True)
     
     objects = LibroManager()
     

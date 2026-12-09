@@ -1,0 +1,25 @@
+2026/12/09 13:21:00 [notice] 123844#161756: signal process started
+2026/12/09 13:21:40 [notice] 26000#164880: signal process started
+2026/12/09 13:23:56 [notice] 166408#2920: signal process started
+2026/12/09 13:23:56 [emerg] 136028#138936: bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+2026/12/09 13:25:28 [emerg] 149660#3752: bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+2026/12/09 13:29:03 [notice] 22892#153420: signal process started
+2026/12/09 13:29:49 [notice] 146424#103208: signal process started
+2026/12/09 13:30:42 [error] 66028#139428: *6 CreateFile() "C:\Users\U16_RSanchez#OGOB\Desktop\Cursos\Curso_django\bibliopro\djbiblio\djbiblio\static_files\staticadmin/css/changelists.css" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: localhost, request: "GET /static/admin/css/changelists.css HTTP/1.1", host: "localhost:9000"
+2026/12/09 13:31:20 [notice] 16156#74052: signal process started
+2026/12/09 13:31:35 [error] 66028#139428: *7 CreateFile() "C:\Users\U16_RSanchez#OGOB\Desktop\Cursos\Curso_django\bibliopro\djbiblio\djbiblio\static_files\staticadmin/css/changelists.css" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: localhost, request: "GET /static/admin/css/changelists.css HTTP/1.1", host: "localhost:9000"
+2026/12/09 13:31:36 [error] 148696#23968: *8 CreateFile() "C:/Users/U16_RSanchez#OGOB/Desktop/Cursos/Curso_django/bibliopro/djbiblio/djbiblio/static_files/staticadmin/css/changelists.css" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: localhost, request: "GET /static/admin/css/changelists.css HTTP/1.1", host: "localhost:9000"
+2026/12/09 13:31:48 [error] 148696#23968: *8 CreateFile() "C:/Users/U16_RSanchez#OGOB/Desktop/Cursos/Curso_django/bibliopro/djbiblio/djbiblio/static_files/staticadmin/css/changelists.css" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: localhost, request: "GET /static/admin/css/changelists.css HTTP/1.1", host: "localhost:9000"
+2026/12/09 13:31:53 [error] 148696#23968: *8 CreateFile() "C:/Users/U16_RSanchez#OGOB/Desktop/Cursos/Curso_django/bibliopro/djbiblio/djbiblio/static_files/staticadmin/css/changelists.css" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: localhost, request: "GET /static/admin/css/changelists.css HTTP/1.1", host: "localhost:9000"
+2026/12/09 13:31:58 [error] 148696#23968: *8 CreateFile() "C:/Users/U16_RSanchez#OGOB/Desktop/Cursos/Curso_django/bibliopro/djbiblio/djbiblio/static_files/staticadmin/css/changelists.css" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: localhost, request: "GET /static/admin/css/changelists.css HTTP/1.1", host: "localhost:9000"
+2026/12/09 13:36:59 [notice] 154756#51612: signal process started
+2026/12/09 13:41:41 [emerg] 108644#138664: unexpected "}" in C:\Users\U16_RSanchez#OGOB\Desktop\Cursos\Curso_django\bibliopro\nginx_configuration/conf/nginx.conf:19
+2026/12/09 13:41:50 [notice] 153200#154304: signal process started
+2026/12/09 13:41:57 [error] 16256#91908: *33 CreateFile() "C:/Users/U16_RSanchez#OGOB/Desktop/Cursos/Curso_django/bibliopro/djbiblio/mediaimage.jpg" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /media/image.jpg HTTP/1.1", host: "127.0.0.1:9000"
+2026/12/09 13:42:09 [error] 16256#91908: *33 CreateFile() "C:/Users/U16_RSanchez#OGOB/Desktop/Cursos/Curso_django/bibliopro/djbiblio/mediaimages.jpg" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /media/images.jpg HTTP/1.1", host: "127.0.0.1:9000"
+2026/12/09 13:42:53 [error] 16256#91908: *33 CreateFile() "C:/Users/U16_RSanchez#OGOB/Desktop/Cursos/Curso_django/bibliopro/djbiblio/mediaimages.jpg" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /media/images.jpg HTTP/1.1", host: "127.0.0.1:9000"
+2026/12/09 13:42:55 [error] 16256#91908: *33 CreateFile() "C:/Users/U16_RSanchez#OGOB/Desktop/Cursos/Curso_django/bibliopro/djbiblio/mediaimages.jpg" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /media/images.jpg HTTP/1.1", host: "127.0.0.1:9000"
+2026/12/09 13:42:55 [error] 16256#91908: *33 CreateFile() "C:/Users/U16_RSanchez#OGOB/Desktop/Cursos/Curso_django/bibliopro/djbiblio/mediaimages.jpg" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /media/images.jpg HTTP/1.1", host: "127.0.0.1:9000"
+2026/12/09 13:43:50 [notice] 162048#146484: signal process started
+2026/12/09 13:51:35 [emerg] 28296#86664: unexpected "}" in C:\Users\U16_RSanchez#OGOB\Desktop\Cursos\Curso_django\bibliopro\nginx_configuration/conf/nginx.conf:7
+2026/12/09 13:51:46 [notice] 166256#159352: signal process started

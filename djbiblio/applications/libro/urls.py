@@ -1,5 +1,7 @@
 from django.urls import path, register_converter
 from . import views, converters
+from django.conf import settings
+from django.conf.urls.static import static
 
 register_converter(converters.TwoDigitsNumber, "nn") # Tipo de dato custom para urls dentro de django
 register_converter(converters.ValidYearsConvert, "aaaa")
@@ -23,5 +25,8 @@ urlpatterns = [
     path('api/editorial/register/', views.RegistrarEditorial.as_view()),
 ]
 
+
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 
 ## Todos los endpoints que no se validen de forma correcta regresa por defecto un 404, es mejor para el servidor
